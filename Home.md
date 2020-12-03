@@ -1,1 +1,1 @@
-使用issues记录博客
+使用issues记录note
